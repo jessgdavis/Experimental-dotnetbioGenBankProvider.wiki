@@ -8,23 +8,20 @@ The Alphabets class has properties which let you select an alphabet, and methods
 
 For example, to use the base DNA alphabet, you can use:
 
-```
-#!fsharp
+```fsharp
 
 let dnaAlphabet = Bio.Alphabets.DNA
 ```
 
 To use the ambiguous form, it would be:
 
-```
-#!fsharp
+```fsharp
 let dnaAlphabet = Bio.Alphabets.AmbiguousDNA
 ```
 
 As mentioned, you can also go directly to the given class and use the static Instance property; for example:
 
-```
-#!fsharp
+```fsharp
 let dnaAlphabet = Bio.DnaAlphabets.Instance
 ```
 
