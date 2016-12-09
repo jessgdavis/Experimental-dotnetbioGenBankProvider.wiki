@@ -2,7 +2,7 @@
 
 * [Short instructions](biotypestypeprovider)
 * [Video demonstration]()
-* [Sample script file]()
+* [Sample script file](Sample-script-file)
 
 # Using .NET Bio with FSharp
 
