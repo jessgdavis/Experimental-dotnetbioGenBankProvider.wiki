@@ -4,8 +4,7 @@ There is a Boyer-Moore search algorithm in .NET Bio, as well as support for Suff
 
 They are both located in the Bio.Algorithms.StringSearch namespace. You could use it like this:
 
-```
-#!fsharp
+```fsharp
 let sequence = new Sequence(Alphabets.AmbiguousDNA, "AGCTAGGTAGCTCAAAAAAGGG")
 let searcher = new BoyerMoore()
 
