@@ -1,0 +1,16 @@
+A sample script file to use the .NET Bio GenBank type provider might look like so:
+
+```fsharp
+
+#I "Z:\Users\Jess\git\Experimental-dotnetbioGenBankProvider"
+
+#r "bin\Experimental-dotnetbioGenBankProvider\Bio.Core.dll"
+#r "bin\Experimental-dotnetbioGenBankProvider\Experimental-dotnetbioGenBankProvider.dll"
+
+type genome = Bio.FSharp.Experimental.GenBankProvider<"Z:\Users\Jess\git\dotnetbio-fsharp-project\Data\NC_012686-Chlamydia trachomatis.gbk">
+
+genome.Accession
+
+```
+
+This script file can be found [here]() and the sample data file can be found [here]()
