@@ -5,7 +5,7 @@
   * [Setting up .NET Bio with F# on Mac](Mac setup)
 
 **Step 2**
-  * [Using .NET Bio in F#](Using .NET Bio in F#)
+  * [Using .NET Bio in F#](Using-.NET-Bio-in-F%23)
 
 **Troubleshooting**
   * [Help, I can't get the package to work!](Troubleshooting)
