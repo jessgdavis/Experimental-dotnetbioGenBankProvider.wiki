@@ -1,3 +1,9 @@
+# Using the .NET Bio GenBank Type Provider
+
+[Short instructions](biotypestypeprovider)
+[Video demonstration]()
+[Sample script file]()
+
 # Using .NET Bio with FSharp
 
 ## Getting Started
@@ -23,7 +29,3 @@ These examples are F# adaptations of the examples seen [here](https://github.com
 7.  [Search a sequence for a pattern efficiently?](Search for a sequence pattern efficiently)
 8. [Download a sequence directly from NCBI?](Download a sequence directly from NCBI)
 9. [Use GenBank sequence metadata?](Use GenBank sequence metadata)
-
-# .NET Bio GenBank Type Provider
-
-[How to use](biotypestypeprovider)
