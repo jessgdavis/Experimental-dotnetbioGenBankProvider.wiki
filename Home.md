@@ -1,7 +1,7 @@
 # Using the .NET Bio GenBank Type Provider
 
 * [Short instructions](biotypestypeprovider)
-* [Video demonstration]()
+* [Video demonstration]() (coming soon)
 * [Sample script file](Sample-script-file)
 
 # Using .NET Bio with FSharp
