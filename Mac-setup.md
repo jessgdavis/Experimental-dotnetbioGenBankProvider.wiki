@@ -1,6 +1,3 @@
-# .NET Bio on Mac (Xamarin Studio)
-[Back Home](Home)
-
 1.  Create a new Xamarin Studio solution, as an F# console project. Your screen should then look like this:
 ![Screenshot 2016-08-09 14.19.13.png](https://bitbucket.org/repo/gaaxA5/images/2463351665-Screenshot%202016-08-09%2014.19.13.png)
  
