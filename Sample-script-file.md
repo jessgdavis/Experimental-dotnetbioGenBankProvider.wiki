@@ -13,4 +13,4 @@ genome.Accession
 
 ```
 
-This script file can be found [here]() and the sample data file can be found [here]()
+This script file can be found [here](https://github.com/jessicagrace17/Experimental-dotnetbioGenBankProvider/blob/master/docs/files/example.fsx) and the sample data file can be found [here](https://github.com/jessicagrace17/Experimental-dotnetbioGenBankProvider/blob/master/docs/files/NC_012686-Chlamydia%20trachomatis.gbk)
