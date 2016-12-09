@@ -1,5 +1,3 @@
-# Select an Alphabet
-
 There are two ways to get alphabets: directly through the corresponding class, or through the Alphabets static class.
 
 .NET Bio supports several alphabet styles oriented around DNA, RNA and Proteins. For each group, there are two sub-groups: base and Ambiguous.
