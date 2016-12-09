@@ -1,7 +1,3 @@
-# Using .NET Bio in F# #
-
-[Back home](Home)
-
 ## General Comments ##
 Whenever you intend to use .NET Bio with F#, first ensure that the Bio.Core package has been correctly installed, as outlined here: [windows](Windows setup) or [mac](Mac setup)
 
@@ -14,22 +10,22 @@ F# interactive files (fsx) are typically used for writing scripts. F# interactiv
 
 2. At the very beginning of your fsx file, include the following:
 
-```
-#!fsharp
+```fsharp
 #r "../packages/FSharp.Data.2.3.2/lib/net40/FSharp.Data.dll"
 #r "../packages/NetBioCore.PCL.2.0.150722/lib/net45/Bio.Core.dll"
 ```
 
 > depending on what you're working with, you may get errors in the F# interactive (fsi) window telling you that you need to reference certain assemblies. You can do this like so:
 
-```
-#!fsharp 
+```fsharp 
 #r "System.IO"
 #r "System.Collections"
 ```
 
 ## Possible problems ##
 * You are getting a "the namespace or module x is not defined" error  
-  >the order of files in F# is important, try right clicking and pressing 'move up' or 'move down' to make sure file dependencies are in the right order
+
+   the order of files in F# is important, try right clicking and pressing 'move up' or 'move down' to make sure file dependencies are in the right order
 * You have written your own logic in a separate file and would like to use it in a F# interactive session  
-  > ```#load yourmodulename ```
+
+   ```#load yourmodulename ```
