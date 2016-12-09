@@ -1,6 +1,3 @@
-# .NET Bio on Windows (Visual Studio)
-[Back Home](Home)
-
 1.  Create a new visual studio solution, as an F# console project. Your screen should then look like this:
 ![Screenshot 2016-08-09 14.15.01.png](https://bitbucket.org/repo/gaaxA5/images/2398870037-Screenshot%202016-08-09%2014.15.01.png)
    
