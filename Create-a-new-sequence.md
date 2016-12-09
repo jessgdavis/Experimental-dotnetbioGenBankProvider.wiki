@@ -5,8 +5,7 @@ To create a genomic sequence, you use the Bio.Sequence class. These are read-onl
 
 There are different sequence implementations available, and the sequence concept is abstracted through an interface ISequence which should be used when passing sequences around.
 
-```
-#!fsharp
+```fsharp
 
 let newSeq = new Bio.Sequence(Bio.Alphabets.DNA, "AGCGTCCATG")
 ```
@@ -15,8 +14,7 @@ let newSeq = new Bio.Sequence(Bio.Alphabets.DNA, "AGCGTCCATG")
 
 If you execute the above code in F# interactive and then query the variable, you will see the following:
 
-```
-#!fsharp
+```fsharp
 
 val newSeq : Bio.Sequence
                 > newSeq;;
@@ -27,16 +25,14 @@ val newSeq : Bio.Sequence
 In order to view the sequence again as a string, execute the following in F# interactive:
 
 
-```
-#!fsharp
+```fsharp
 
 newSeq.ConvertToString();;
 ```
 
 Which will show:
 
-```
-#!fsharp
+```fsharp
 
 val it : string = "AGCGTCCATG"
 ``` 
