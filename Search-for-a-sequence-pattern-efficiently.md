@@ -1,5 +1,3 @@
-# Search for a sequence pattern efficiently #
-
 There is a Boyer-Moore search algorithm in .NET Bio, as well as support for Suffix Trees which are good for this sort of thing. 
 
 They are both located in the Bio.Algorithms.StringSearch namespace. You could use it like this:
