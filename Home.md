@@ -1,5 +1,6 @@
-## Getting Started
+# Using .NET Bio with FSharp
 
+## Getting Started
 **Step 1**
   * [Setting up .NET Bio with F# on Windows](Windows setup)
   * [Setting up .NET Bio with F# on Mac](Mac setup)
@@ -25,6 +26,6 @@ These examples are F# adaptations of the examples seen [here](https://github.com
 8. [Download a sequence directly from NCBI?](Download a sequence directly from NCBI)
 9. [Use GenBank sequence metadata?](Use GenBank sequence metadata)
 
-## .NET Bio GenBank Type Provider
+# .NET Bio GenBank Type Provider
 
 [How to use](biotypestypeprovider)
