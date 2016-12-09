@@ -1,16 +1,14 @@
 ## Getting Started
 
-* **Step 1**
+**Step 1**
   * [Setting up .NET Bio with F# on Windows](Windows setup)
   * [Setting up .NET Bio with F# on Mac](Mac setup)
 
-* **Step 2**
+**Step 2**
   * [Using .NET Bio in F#](Using)
 
-* **Troubleshooting**
+**Troubleshooting**
   * [Help, I can't get the package to work!](Troubleshooting)
-
-----------
 
 ## .NET Bio Cookbook
 #### How do I...
@@ -26,8 +24,6 @@ These examples are F# adaptations of the examples seen [here](https://github.com
 7.  [Search a sequence for a pattern efficiently?](Search for a sequence pattern efficiently)
 8. [Download a sequence directly from NCBI?](Download a sequence directly from NCBI)
 9. [Use GenBank sequence metadata?](Use GenBank sequence metadata)
-
-----------
 
 ## .NET Bio GenBank Type Provider
 
