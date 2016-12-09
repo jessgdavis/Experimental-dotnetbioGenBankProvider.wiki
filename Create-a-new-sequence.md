@@ -1,6 +1,3 @@
-# Create a new Sequence
-[Back Home](Home)
-
 To create a genomic sequence, you use the Bio.Sequence class. These are read-only, in-memory arrays of data with an associated alphabet
 
 There are different sequence implementations available, and the sequence concept is abstracted through an interface ISequence which should be used when passing sequences around.
