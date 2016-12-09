@@ -1,19 +1,19 @@
 ## Getting Started
 
-### Step 1 
-[Setting up .NET Bio with F# on Windows](Windows setup)
+* **Step 1**
+  * [Setting up .NET Bio with F# on Windows](Windows setup)
+  * [Setting up .NET Bio with F# on Mac](Mac setup)
 
-[Setting up .NET Bio with F# on Mac](Mac setup)
+* **Step 2**
+  * [Using .NET Bio in F#](Using)
 
-### Step 2
-[Using .NET Bio in F#](Using)
-
-### Troubleshooting
-[Help, I can't get the package to work!](Troubleshooting)
+* **Troubleshooting**
+  * [Help, I can't get the package to work!](Troubleshooting)
 
 ----------
 
-## .NET Bio Cookbook: How Do I... 
+## .NET Bio Cookbook
+#### How do I...
 
 These examples are F# adaptations of the examples seen [here](https://github.com/dotnetbio/dotnetbio.github.io/blob/master/Cookbook.md)
 
@@ -29,7 +29,6 @@ These examples are F# adaptations of the examples seen [here](https://github.com
 
 ----------
 
-## Project Component Instructions
-[Upstream Analysis Workflow](workflow)
+## .NET Bio GenBank Type Provider
 
-[BioTypesTypeProvider](biotypestypeprovider)
+[How to use](biotypestypeprovider)
