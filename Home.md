@@ -17,7 +17,7 @@ These examples are F# adaptations of the examples seen [here](https://github.com
 
 1.  [Create a new sequence?](Create a new sequence)
 2.  [Select an Alphabet?](Select an alphabet)
-3.  [Load sequences from a file?](Load sequences from a file)
+3.  [Load sequences from a file?](Load-sequences-from-file)
 4.  [Save sequences to a file?](Save sequences to a file)
 5.  [Issue a BLAST request to NCBI?](Issue a BLAST request to NCBI)
 6.  [Align two sequences?](Align two sequences)
