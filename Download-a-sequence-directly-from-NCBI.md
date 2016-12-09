@@ -1,11 +1,8 @@
-# Download a sequence directly from NCBI #
-
 To download a GenBank-formatted genome from the NCBI FTP server, you need to know the name of the folder in which the file is stored and the accession code for the genome.
 
 The below method takes the folder name of the genome you are interested in input, and saves and downloads this file into a data folder. In this case we are downloading from the bacteria/Escherichia_coli folder. 
 
-```
-#!fsharp
+```fsharp
 let downloadAndSaveGenbankFile folderName =
         let remoteUri = "ftp://ftp.ncbi.nlm.nih.gov/genomes/genbank/bacteria/Escherichia_coli/latest_assembly_versions/" 
         let remoteFileName = folderName + "_genomic.gbff.gz"
@@ -26,8 +23,7 @@ let downloadAndSaveGenbankFile folderName =
 
 Here is a method which may be helpful - it gets the directory listing from a specified folder and returns it as a list, so you can try to identify file paths from within F# interactive.
 
-```
-#!fsharp
+```fsharp
 let getListOfEcoliFileNamesAsSequence =
         let getStreamOfEcoliFileNames =
             let request = WebRequest.Create("ftp://ftp.ncbi.nlm.nih.gov/genomes/genbank/bacteria/Escherichia_coli/latest_assembly_versions/") :?> FtpWebRequest
