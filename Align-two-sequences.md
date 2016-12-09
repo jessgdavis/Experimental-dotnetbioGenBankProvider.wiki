@@ -1,11 +1,6 @@
-# Align two sequences #
-
-[Back Home](Home)
-
 To align two sequences, pick the aligner you'd like to use, set it up with parameters and then call the Align method, passing your sequences.
 
-```
-#!fsharp
+```fsharp
 
 open Bio
 open Bio.Algorithms.Alignment
