@@ -18,8 +18,8 @@ If you wish to parse all sequences, use ```parser.Parse(stream)```, though your 
 ```fsharp
 // Method to get the genome sequence contained in a file specified by the fileName parameter
 let GetGenomeSeq fileName =
-        let stream = File.OpenRead fileName 
-        let parser = Bio.IO.SequenceParsers.FindParserByFileName fileName
-        parser.ParseOne stream
+    let stream = File.OpenRead fileName 
+    let parser = Bio.IO.SequenceParsers.FindParserByFileName fileName
+    parser.ParseOne stream
 
 ```
