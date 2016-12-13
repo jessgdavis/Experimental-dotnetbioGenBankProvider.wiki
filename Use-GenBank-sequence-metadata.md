@@ -2,11 +2,11 @@ Unlike other sequence file formats such as FASTA which are primarily for communi
 
 First, load a sequence from a GenBank file:
 
-```csharp
-let getGenomeSeq fileName =
-    let getStream = File.OpenRead(fileName)
-    let getParser fileName = fileName |> Bio.IO.SequenceParsers.FindParserByFileName
-    getParser(fileName).ParseOne((getStream fileName))
+```fsharp
+let GetGenomeSeq fileName =
+    let stream = File.OpenRead fileName 
+    let parser = Bio.IO.SequenceParsers.FindParserByFileName fileName
+    parser.ParseOne stream
 ```
 
 Some basic information about the genome can be obtained directly from the ISequence object, but feature annotations are stored in a metadata object within the ISequence. To get a reference to the GenBank metadata:
