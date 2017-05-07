@@ -29,6 +29,6 @@ results |>
     Seq.iter (fun ispa -> Console.Write((ispa.ToString():string))
                           Console.WriteLine("Processing Pairwise Alignments: " + sprintf "%d" ispa.PairwiseAlignedSequences.Count + " entries")
                           ispa.PairwiseAlignedSequences|> Seq.iter (fun pas -> Console.Write("Alignment Score:" + pas.Metadata.["score"].ToString()))
-                 )
+             )
 ```
 
