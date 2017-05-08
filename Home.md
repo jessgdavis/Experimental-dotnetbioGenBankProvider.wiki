@@ -8,7 +8,7 @@
 
 ## Getting Started
 **Step 1**
-  * [Setting up .NET Bio with F# on Windows](Windows setup)
+  * [Setting up .NET Bio with F# on Windows](Windows-Setup)
   * [Setting up .NET Bio with F# on Mac](Mac setup)
 
 **Step 2**
